@@ -52,7 +52,7 @@ OtakuLog takes inspiration from colorful, playful web design, combined with an a
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/UTKARSH070507/OtakuLog
 ```
 
 Navigate to the project directory:

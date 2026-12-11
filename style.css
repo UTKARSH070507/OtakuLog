@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #FFFDF5;
+}
+
+h1, h2, h3, h4, .logo {
+  font-family: var(--font-heading);
+}
+
+.header{
+    background-color: black;
+    height:auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+#logo{
+    height: 60px;
+    padding: 10px 10px;
+}
+
+.nav{
+    padding-right: 20px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.nav a:hover{
+    transform: scale(1.1);
+    color: #9BCBF2;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.hero{
+    display: flex;              /* the main fix */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    min-height: 900px;
+    box-sizing: border-box;
+    padding: 25px;
+    position: relative;
+    background: url(Others/Hero.png) center / cover;
+    border-radius: 10px;
+}
+
+.main .grad{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.45;
+    position: absolute;
+}
+
+.hero > :nth-child(1){
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 80px;
+    text-align: center;
+    z-index: 10;
+}
+
+.hero > :nth-child(2){
+    color: #FFD60A;
+    font-size: 60px;
+    font-weight: 500;
+    text-align: center;
+    z-index: 10;
+}
+
+.hero > :nth-child(3){
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 300;
+    text-align: center;
+    z-index: 10;
+}
+
+.hero > :nth-child(4){
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 20px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: larger;
+    color: black;
+    background-color: whitesmoke;
+    cursor: pointer;
+    z-index: 10;
+    border: 0;
+    text-align: center;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+
+.hero > :nth-child(4):hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 15px #9BCBF2;
+}
+
+.main .stats{
+    background-color: #9BCBF2;
+    height: auto;
+    padding: 15px;
+    border-radius: 10px
+}
+
+.main .stats .heading{
+    font-size: 30px;
+    padding: 15px;
+    color:#FFFDF5;
+    font-weight: 1000;
+}
+
+.main .stats .box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.main .stats .box span{
+    background-color: #FFFDF5;
+    display: inline-block;
+    padding: 10px;
+    height: auto;
+    border-radius: 10px;
+    min-width: 30vw;
+    box-sizing: border-box;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main .stats .box span p{
+    margin-top: 15px;
+}

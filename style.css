@@ -10,7 +10,7 @@
 
 body {
   font-family: var(--font-body);
-  background-color: #FFFDF5;
+  background-color: #FFD60A;
 }
 
 h1, h2, h3, h4, .logo {
@@ -59,17 +59,19 @@ h1, h2, h3, h4, .logo {
 }
 
 .hero{
+    margin-top: 3px;
     display: flex;              /* the main fix */
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 30px;
+    gap: 40px;
     min-height: 900px;
     box-sizing: border-box;
     padding: 25px;
     position: relative;
     background: url(Others/Hero.png) center / cover;
     border-radius: 10px;
+    background-color: #FFD60A;
 }
 
 .main .grad{
@@ -83,14 +85,14 @@ h1, h2, h3, h4, .logo {
 .hero > :nth-child(1){
     color: #FFFFFF;
     font-weight: bold;
-    font-size: 80px;
+    font-size: 50px;
     text-align: center;
     z-index: 10;
 }
 
 .hero > :nth-child(2){
     color: #FFD60A;
-    font-size: 60px;
+    font-size: 30px;
     font-weight: 500;
     text-align: center;
     z-index: 10;
@@ -98,14 +100,14 @@ h1, h2, h3, h4, .logo {
 
 .hero > :nth-child(3){
     color: #FFFFFF;
-    font-size: 40px;
+    font-size: 20px;
     font-weight: 300;
     text-align: center;
     z-index: 10;
 }
 
 .hero > :nth-child(4){
-    margin-top: 10px;
+    margin-top: 30px;
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -128,6 +130,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats{
+    margin-top: 3px;
     background-color: black;
     height: auto;
     padding: 15px;
@@ -158,7 +161,8 @@ h1, h2, h3, h4, .logo {
     padding: 10px;
     height: auto;
     border-radius: 10px;
-    min-width: 25vw;
+    min-width: max(25vw,200px);
+    max-width: 40vw;
     box-sizing: border-box;
     align-items: center;
     flex-wrap: wrap;
@@ -173,5 +177,5 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats .box span p{
-    margin-top: 15px;
+    margin: 15px;
 }

@@ -21,6 +21,9 @@ h1, h2, h3, h4, .logo {
     background-color: black;
     height:auto;
     display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
     align-items: center;
     justify-content: space-between;
     border-radius: 10px;
@@ -33,7 +36,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .nav{
-    padding-right: 20px;
+    padding: 20px;
 }
 
 .nav a{
@@ -125,7 +128,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats{
-    background-color: #9BCBF2;
+    background-color: black;
     height: auto;
     padding: 15px;
     border-radius: 10px
@@ -140,6 +143,8 @@ h1, h2, h3, h4, .logo {
 
 .main .stats .box{
     display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     flex-direction: row;
     align-items: center;
     justify-content: space-around;
@@ -148,15 +153,23 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats .box span{
-    background-color: #FFFDF5;
+    background-color: #9BCBF2;
     display: inline-block;
     padding: 10px;
     height: auto;
     border-radius: 10px;
-    min-width: 30vw;
+    min-width: 25vw;
     box-sizing: border-box;
     align-items: center;
     flex-wrap: wrap;
+    gap: 20px;
+
+    transition: transform 0.3s ease,box-sahdow 0.3s ease;
+}
+
+.main .stats .box span:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 20px #9BCBF2;
 }
 
 .main .stats .box span p{

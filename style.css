@@ -18,7 +18,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .header{
-    background-color: black;
+    background-color: #0f0f0f;
     height:auto;
     display: flex;
     flex-wrap: wrap;
@@ -71,7 +71,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .hero{
-    margin-top: 5px;
+    margin-top: 1px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -142,8 +142,8 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats{
-    margin-top: 5px;
-    background-color: black;
+    margin-top: 1px;
+    background-color: #0f0f0f;
     height: auto;
     padding: 15px;
     border-radius: 10px
@@ -193,7 +193,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .recent{
-    margin-top: 5px;
+    margin-top: 1px;
     height: auto;
     border-radius: 10px;
     background-color: #FFFDF5;
@@ -285,4 +285,28 @@ h1, h2, h3, h4, .logo {
 
 .main .recent .cards div:hover {
     box-shadow: -8px 4px 16px #9BCBF2;
+}
+
+.footer{
+    height: auto;
+    margin-top: 1px;
+    border-radius: 10px;
+    background-color: #0f0f0f;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.footer :nth-child(1){
+    color: white;
+    font-size: 30px;
+    padding: 15px 0px 0px 15px;
+}
+
+.footer :nth-child(2){
+    color: white;
+    font-size: 15px;
+    margin-left: 15px;
+    padding-bottom: 20px;
 }

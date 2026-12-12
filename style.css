@@ -27,7 +27,6 @@ h1, h2, h3, h4, .logo {
     align-items: center;
     justify-content: space-between;
     border-radius: 10px;
-    margin-top: 2px;
 }
 
 #logo{
@@ -38,6 +37,19 @@ h1, h2, h3, h4, .logo {
 .nav{
     padding: 20px;
 }
+
+@media (max-width: 768px){
+    #logo{
+        height: 40px;
+        padding: 6px;
+        padding-bottom: 0px;
+    }
+    .nav{
+    padding: 10px;
+    padding-top: 0px;
+    }
+}
+
 
 .nav a{
     text-decoration: none;
@@ -59,8 +71,8 @@ h1, h2, h3, h4, .logo {
 }
 
 .hero{
-    margin-top: 3px;
-    display: flex;              /* the main fix */
+    margin-top: 5px;
+    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -130,7 +142,7 @@ h1, h2, h3, h4, .logo {
 }
 
 .main .stats{
-    margin-top: 3px;
+    margin-top: 5px;
     background-color: black;
     height: auto;
     padding: 15px;
@@ -167,8 +179,8 @@ h1, h2, h3, h4, .logo {
     align-items: center;
     flex-wrap: wrap;
     gap: 20px;
-
-    transition: transform 0.3s ease,box-sahdow 0.3s ease;
+    margin-top: 15px;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
 }
 
 .main .stats .box span:hover{
@@ -178,4 +190,99 @@ h1, h2, h3, h4, .logo {
 
 .main .stats .box span p{
     margin: 15px;
+}
+
+.main .recent{
+    margin-top: 5px;
+    height: auto;
+    border-radius: 10px;
+    background-color: #FFFDF5;
+}
+
+.main .recent> :nth-child(1){
+    font-size: 30px;
+    font-weight: 900;
+    padding: 15px 15px 5px 15px;
+}
+
+.main .recent> :nth-child(2){
+    font-size: 20px;
+    font-weight: 100;
+    padding-left: 15px;
+    padding-bottom: 20px;
+}
+
+.main .recent .cards{
+    height: auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+}
+
+.main .recent .cards img,.main .recent .cards div{
+    height: 360px;
+    aspect-ratio: 2 / 3;
+    border-radius: 10px;
+    border: 3px solid black; 
+    box-shadow: -8px 4px 16px rgba(0, 0, 0, 0.35);
+    margin-left: -70px; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.main .recent .cards img{
+    object-fit: cover;
+}
+
+.main .recent .cards div{
+    background-color: #FFFDF5;
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.main .recent .cards img:first-child {
+    margin-left: 0;
+}
+
+@media (min-width: 1820px) {
+    .main .recent .cards {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .main .recent .cards img,.main .recent .cards div{
+        height: 260px;
+        margin-left: -85px;
+    }
+
+    .main .recent .cards img:first-child {
+        margin-left: 0;
+    }
+
+    .main .recent .cards div {
+        font-size: 18px;
+    }
+}
+
+.main .recent .cards img:hover,.main .recent .cards div:hover{
+    transform: translateY(-20px) scale(1.06);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+.main .recent .cards div:hover {
+    box-shadow: -8px 4px 16px #9BCBF2;
 }

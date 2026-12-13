@@ -4,79 +4,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OtakuLog</title>
-    <link rel="icon" href="Others/Fevicon.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="styles/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
-
+    <script src="scripts/scripts.js" defer></script>
 </head>
 
 <body>
-    <div class="header">
-        <a href="index.html"><img src="Others/Logo.png" alt="Logo" id="logo"></a>
-        <div class="nav">
+    <header class="header">
+        <a href="index.html" class="logo-link">
+            <img src="assets/images/Logo.png" alt="OtakuLog Logo" id="logo">
+        </a>
+        <nav class="nav" aria-label="Primary">
             <ul>
-                <a href="index.html"><li>Home</li></a>
-                <a href="collection.html"><li>Collection</li></a>
-                <a href="about.html"><li>About</li></a>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="pages/collection.html">Collection</a></li>
+                <li><a href="pages/about.html">About</a></li>
             </ul>
-        </div>
-    </div>
+        </nav>
+    </header>
 
-    <div class="main">
-        <div class="hero">
-            <span>EVERY ANIME HAS A STORY.</span>
-            <span>THIS IS YOURS.</span>
-            <span>Keep track of every anime you've watched, rate your favourites and never forget a story.</span>
-            <button >Explore My Collection <span class="material-symbols-outlined">   arrow_forward</span> </button>
-            <div class="grad"></div>
-        </div>
+    <main class="main">
+        <section class="hero">
+            <h1 class="hero-title">EVERY ANIME HAS A STORY.</h1>
+            <p class="hero-subtitle">THIS IS YOURS.</p>
+            <p class="hero-description">Keep track of every anime you've watched, rate your favourites and never forget a story.</p>
+            <a href="pages/collection.html" class="hero-cta">
+                Explore My Collection
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+            <div class="grad" aria-hidden="true"></div>
+        </section>
 
-        <div class="stats">
-            <div class="heading">MY ANIME JOURNEY</div>
+        <section class="stats" aria-labelledby="stats-heading">
+            <h2 id="stats-heading" class="heading">MY ANIME JOURNEY</h2>
             <div class="box">
-                <span>
-                    <h1>127</h1>
-                    <p>Completed</p>
-                </span>
-                <span>
-                    <h1>12</h1>
-                    <p>Watching</p>
-                </span>
-                <span>
-                    <h1>9.2</h1>
-                    <p>Average Rating</p>
-                </span>
+                <div class="stat-card">
+                    <p class="stat-value">127</p>
+                    <p class="stat-label">Completed</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-value">12</p>
+                    <p class="stat-label">Watching</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-value">9.2</p>
+                    <p class="stat-label">Average Rating</p>
+                </div>
             </div>
-        </div>
+        </section>
 
-        <div class="recent">
-            <div>RECENTLY WATCHED</div>
-            <div>A glimpse into your latest anime adventures</div>
+        <section class="recent" aria-labelledby="recent-heading">
+            <h2 id="recent-heading" class="recent-title">RECENTLY WATCHED</h2>
+            <p class="recent-subtitle">A glimpse into your latest anime adventures</p>
 
             <div class="cards">
-                <img src="Anime Cards/Attack On Titan.jpeg">
-                <img src="Anime Cards/Bleach.jpeg">
-                <img src="Anime Cards/DBZ.jpeg">
-                <img src="Anime Cards/DEATH NOTE.jpeg">
-                <img src="Anime Cards/Dororo.jpeg">
-                <img src="Anime Cards/Dr.Stone.jpeg">
-                <img src="Anime Cards/Hell's Paradise.jpeg">
-                <img src="Anime Cards/Naruto.jpeg">
-                <img src="Anime Cards/Parasyte_The Maxim.jpeg">
-                <div>See More <span class="material-symbols-outlined">   arrow_forward</span> </div>
+                <img src="assets/images/anime-cards/Attack On Titan.jpeg" alt="Attack on Titan" loading="lazy">
+                <img src="assets/images/anime-cards/Bleach.jpeg" alt="Bleach" loading="lazy">
+                <img src="assets/images/anime-cards/DBZ.jpeg" alt="Dragon Ball Z" loading="lazy">
+                <img src="assets/images/anime-cards/DEATH NOTE.jpeg" alt="Death Note" loading="lazy">
+                <img src="assets/images/anime-cards/Dororo.jpeg" alt="Dororo" loading="lazy">
+                <img src="assets/images/anime-cards/Dr.Stone.jpeg" alt="Dr. Stone" loading="lazy">
+                <img src="assets/images/anime-cards/Hell's Paradise.jpeg" alt="Hell's Paradise" loading="lazy">
+                <img src="assets/images/anime-cards/Naruto.jpeg" alt="Naruto" loading="lazy">
+                <img src="assets/images/anime-cards/Parasyte_The Maxim.jpeg" alt="Parasyte: The Maxim" loading="lazy">
+                <a href="pages/collection.html" class="see-more-card">
+                    See More
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
             </div>
-        </div>
+        </section>
+    </main>
 
-
-    </div>
-
-    <div class="footer">
-        <span>OtakuLog.</span>
-        <span>Your anime journey, one episode at a time.</span>
-    </div>
+    <footer class="footer">
+        <span class="footer-brand">OtakuLog.</span>
+        <span class="footer-tagline">Your anime journey, one episode at a time.</span>
+    </footer>
 </body>
 </html>

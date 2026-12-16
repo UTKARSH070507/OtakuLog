@@ -4,16 +4,17 @@
 
 OtakuLog is a personal anime tracking website where you can organize the anime you've watched, keep track of what you're currently watching, discover new anime, and rate your favourites.
 
-Built with a colorful, anime-inspired design, OtakuLog aims to make managing your anime journey simple and enjoyable.
+Built with a dark, glassmorphic anime-inspired design, OtakuLog aims to make managing your anime journey simple and enjoyable.
 
 ## ✨ Features
 
 - 📚 **Personal Collection:** Keep all your watched anime organized in one place.
 - 🔍 **Anime Search:** Search for anime using an external anime API.
-- ⭐ **Personal Ratings:** Rate anime on a 5-star scale.
-- 📊 **Watch Progress:** Track your watching status and episodes watched.
+- ⭐ **Personal Ratings:** Rate anime and track your average score.
+- 📊 **Watch Progress:** Track your watching status (`Completed`, `Watching`) and episodes watched.
 - ❤️ **Favourites:** Save your favourite anime.
-- 📈 **Statistics:** View your anime-watching activity and collection stats.
+- 📈 **Statistics:** View your anime-watching activity and collection stats (`My Anime Journey`).
+- 🃏 **Recently Watched Showcase:** Browse your latest anime in an interactive overlapping card deck.
 - 🔐 **Private Account:** Keep your personal collection private with authentication.
 - ☁️ **Cloud Access:** Access your collection from anywhere.
 
@@ -21,30 +22,46 @@ Built with a colorful, anime-inspired design, OtakuLog aims to make managing you
 
 ## 🎨 Design
 
-OtakuLog takes inspiration from colorful, playful web design, combined with an anime-inspired visual identity.
+OtakuLog features a dark cinematic interface with frosted-glass surfaces and bold display typography:
 
-- Dark cinematic interface
-- Bold typography
-- Anime-inspired visuals
-- Red and orange accent colors
-- Responsive layout
+- Dark theme (`#08090d`) with frosted glassmorphism (`backdrop-filter: blur`)
+- Typography: **Zen Kaku Gothic New**, **Bebas Neue**, and **Inter**
+- Material Symbols Outlined icons
+- Anime-inspired full-bleed background visuals
+- Responsive layout across desktop, tablet, and mobile viewports
+
+## 📁 Project Structure
+
+```text
+OtakuLog/
+├── index.html              # Homepage (hero, stats, recently watched deck, footer)
+├── pages/
+│   ├── collection.html     # Collection page (in progress)
+│   └── about.html          # About page (in progress)
+├── styles/
+│   └── index.css           # Main stylesheet and responsive media queries
+├── scripts/
+│   └── scripts.js          # Client-side scripts (planned)
+└── assets/
+    └── images/             # Backgrounds, logo, favicon, and anime card artwork
+```
 
 ## 🛠️ Tech Stack
 
 **Frontend**
-- HTML
-- CSS
-- JavaScript
+- HTML5
+- CSS3
+- JavaScript (planned)
 - React (planned)
 
-**Backend**
+**Backend (planned)**
 - Node.js
 - Express.js
 
-**Database**
+**Database (planned)**
 - PostgreSQL
 
-**Anime Data**
+**Anime Data (planned)**
 - Jikan API
 
 ## 🚀 Getting Started
@@ -67,14 +84,16 @@ Open the project in VS Code:
 code .
 ```
 
-Run the frontend using the Live Server extension or your preferred local development server.
+Run the frontend using the Live Server extension or any local static server.
 
 ## 🗺️ Development Roadmap
 
 - [x] Project concept and requirements
 - [x] Initial visual direction
-- [ ] Homepage and hero section
-- [ ] Responsive website layout
+- [x] Homepage and hero section
+- [x] Responsive website layout
+- [x] Stats & Recently Watched card deck UI
+- [ ] Collection and About pages
 - [ ] Anime search integration
 - [ ] Anime collection management
 - [ ] User authentication
@@ -92,7 +111,7 @@ The goal of OtakuLog is to build a complete full-stack anime tracker that provid
 
 **Currently in development.**
 
-New features and improvements will be added as the project progresses.
+The homepage UI and responsive layout are in place; interactive features, subpages, and backend integration will be added as the project progresses.
 
 ---
 

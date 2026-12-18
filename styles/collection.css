@@ -99,6 +99,7 @@ body {
     font-family: var(--primary-font);
     color: var(--text);
     padding: 20px;
+    position: relative;
 }
 
 .main .heading {
@@ -107,6 +108,102 @@ body {
     text-align: center;
     font-family: var(--secondary-font);
 }
+
+.main .subtitle {
+    font-size: 20px;
+    padding: 20px;
+    padding-top: 0;
+    text-align: center;
+    font-family: var(--other-font);
+    color: var(--text-muted);
+}
+
+.main .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.main .btn .search{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    width: 40%;
+    height: 52px;
+}
+
+.main .btn .search input{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    width: 90%;
+    font-size: 17px;
+    color: var(--text);
+}
+.main .btn .search button{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 25px;
+    color: var(--text);
+}
+
+.main .btn .filter{
+    display: flex;
+    height: 52px;
+    width: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.main .btn .filter label{
+    font-size: 17px;
+    padding: 15px 10px;
+    font-family: var(--other-font);
+}
+
+.main .btn .filter select{
+    font-size: 17px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+    color: var(--text);
+    padding: 15px 10px;
+    font-family: var(--other-font);
+}
+
+.main .btn .add{
+    display: flex;
+    justify-content: center;
+    color: var(--text);
+    transition: transform 0.2s ease,box-shadow 0.2s ease,font-weight 0.2s ease;
+}
+
+.main .btn .add:hover{
+    transform: scale(1.07) translateY(-4px);
+    box-shadow: -8px 4px 16px var(--white-glow);
+    font-weight: bold;
+}
+
+.main .btn .add span{
+    display: block;
+    font-size: 20px;
+    padding: 15px;
+    padding-right: 0;
+}
+
+.main .add p{
+    font-family: var(--other-font);
+    font-size: 17px;
+    padding: 15px;
+}
+
 .main .collection{
     display: grid;
     padding: 25px;
@@ -176,7 +273,6 @@ body {
 .card:hover .arrow{
     opacity: 1;
     transform: translate(-50%,-50%) scale(1);
-
 }
 
 .footer {
@@ -202,6 +298,12 @@ body {
     font-size: 25px;
     font-family: var(--secondary-font);
     color: var(--text-muted);
+}
+
+@media screen and (max-width: 1000px){
+    .main .head {
+        flex-direction: column;
+    }
 }
 
 @media screen and (max-width: 670px) {
@@ -234,9 +336,20 @@ body {
         width: 80vw;
     }
 
+    .main .btn{
+        flex-wrap: wrap;
+    }
+
+    .main .btn .search{
+        width: 80%;
+    }
+    .main .btn .add{
+        scale: 0.8;
+    }
+
     .main .collection{
-        padding: 0px;
-        grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+        gap: 15px;
+        grid-template-columns: repeat(auto-fill,minmax(170px,1fr));
     }
 
     .card .title {
@@ -244,10 +357,11 @@ body {
     }
 
     .collection .card{
-        width: 200px;
+        width: 170px;
         height: 100%;
-        padding: 6px;
+        padding: 4px;
     }
+
     .poster .arrow{
         top: 150px;
     }

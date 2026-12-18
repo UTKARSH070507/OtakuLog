@@ -18,7 +18,7 @@ Built with a dark, glassmorphic anime-inspired design, OtakuLog aims to make man
 - 🔐 **Private Account:** Keep your personal collection private with authentication.
 - ☁️ **Cloud Access:** Access your collection from anywhere.
 
-*Some features are planned and will be added as development progresses.*
+_Some features are planned and will be added as development progresses._
 
 ## 🎨 Design
 
@@ -49,19 +49,23 @@ OtakuLog/
 ## 🛠️ Tech Stack
 
 **Frontend**
+
 - HTML5
 - CSS3
 - JavaScript (planned)
 - React (planned)
 
 **Backend (planned)**
+
 - Node.js
 - Express.js
 
 **Database (planned)**
+
 - PostgreSQL
 
 **Anime Data (planned)**
+
 - Jikan API
 
 ## 🚀 Getting Started

@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #08090d;
+    --bg-secondary: #111216;
+
+    --glass: rgba(255, 255, 255, 0.07);
+    --glass-light: rgba(255, 255, 255, 0.04);
+    --glass-border: rgba(255, 255, 255, 0.14);
+
+    --text: #ffffff;
+    --text-muted: #a1a1aa;
+
+    --white-glow: rgba(255, 255, 255, 0.18);
+
+    --primary-font: "Zen Kaku Gothic New", sans-serif;
+    --secondary-font: "Bebas Neue", sans-serif;
+    --other-font: "Inter", sans-serif;
+}
+
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+
+    box-shadow: -3px 3px 5px rgba(216, 216, 216, 0.25);
+}
+
+body {
+    background-image: url(../assets/images/bg2.png);
+    background-position: center;
+    background-size: cover;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.header {
+    height: auto;
+    width: 90vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    color: aliceblue;
+    z-index: 10;
+    margin-bottom: 25px;
+}
+
+.header .nav a {
+    color: var(--text);
+    text-decoration: none;
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    margin: 25px;
+    font-family: var(--other-font);
+}
+
+.header .nav a:hover,
+.header .nav a:focus-visible {
+    transform: scale(1.07);
+    color: #9bcbf2;
+    text-shadow: -1px 1px 5px var(--white-glow);
+}
+
+.header .nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    padding-right: 30px;
+}
+
+.header .logo {
+    height: 60px;
+    padding: 10px;
+    padding-left: 30px;
+    display: block;
+}
+
+.main {
+    width: 90vw;
+    margin: auto;
+    height: auto;
+    margin-bottom: 25px;
+    font-family: var(--primary-font);
+    color: var(--text);
+    padding: 20px;
+}
+
+.main .heading {
+    font-size: 50px;
+    padding: 20px;
+    text-align: center;
+    font-family: var(--secondary-font);
+}
+.main .collection{
+    display: grid;
+    padding: 25px;
+    justify-content: center;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fill,minmax(240px,1fr));
+    place-items: center;
+}
+
+.collection .card{
+    width: 240px;
+    height: 100%;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+    border: 2px solid rgb(62, 62, 62);
+}
+
+.card .title {
+    font-family: var(--other-font);
+    color: var(--text-muted);
+    font-size: 16px;
+    padding: 10px 6px 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.footer {
+    width: 90vw;
+    height: auto;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer h2 {
+    padding: 10px 20px;
+    font-size: 40px;
+    font-family: var(--primary-font);
+    color: var(--text);
+}
+
+.footer p {
+    padding: 10px 20px;
+    font-size: 25px;
+    font-family: var(--secondary-font);
+    color: var(--text-muted);
+}
+
+@media screen and (max-width: 670px) {
+    .header {
+        flex-direction: column;
+        width: 80vw;
+        justify-content: center;
+        gap: 4px;
+        z-index: 10;
+        padding: 10px 15px;
+    }
+
+    .header .logo {
+        height: 50px;
+        padding: 0;
+    }
+
+    .header .nav ul {
+        padding-right: 0;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .header .nav a {
+        margin: 0;
+        padding: 4px 8px;
+    }
+
+    .main{
+        width: 80vw;
+    }
+
+    .main .collection{
+        padding: 0px;
+        grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    }
+
+    .collection .card{
+        width: 200px;
+        height: 100%;
+        padding: 6px;
+    }
+
+    .footer {
+        width: 80vw;
+    }
+}

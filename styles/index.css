@@ -382,7 +382,7 @@
 
     .header {
         flex-direction: column;
-        width: 80vw;
+        width: 85vw;
         justify-content: center;
         gap: 4px;
         z-index: 10;
@@ -414,11 +414,11 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        width: 80vw;
+        width: 85vw;
     }
 
     .box2 .recent {
-        width: 80vw;
+        width: 85vw;
     }
 
     .box2 .recent .cards {
@@ -432,6 +432,6 @@
     }
 
     .box2 .footer {
-        width: 80vw;
+        width: 85vw;
     }
 }

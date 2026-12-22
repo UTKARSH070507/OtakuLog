@@ -91,7 +91,7 @@ body {
     display: block;
 }
 
-.main{
+.main {
     height: auto;
     width: 90vw;
     margin: auto;
@@ -111,7 +111,7 @@ body {
     padding: 0 0 20px 20px;
 }
 
-.main .overview{
+.main .overview {
     height: auto;
     width: 100%;
     display: flex;
@@ -121,21 +121,21 @@ body {
     margin-bottom: 20px;
 }
 
-.main .overview .stat{
+.main .overview .stat {
     display: flex;
     flex-direction: column;
     height: auto;
     gap: 15px;
 }
 
-.main .overview .stat h1{
+.main .overview .stat h1 {
     display: inline-block;
     font-family: var(--secondary-font);
     color: var(--text);
     font-size: 40px;
 }
 
-.main .overview .stat p{
+.main .overview .stat p {
     display: inline-block;
     font-family: var(--other-font);
     color: var(--text-muted);
@@ -151,7 +151,16 @@ body {
     margin-bottom: 20px;
 }
 
-.main .genre .stat{
+.main .genre .title {
+    color: var(--text);
+    font-family: var(--secondary-font);
+    font-weight: 700;
+    font-size: 40px;
+    padding: 20px;
+    padding-top: 0;
+}
+
+.main .genre .stat {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -178,32 +187,26 @@ body {
     width: 70vw;
 }
 
-.main .genre .stat:nth-child(1) .bar .num {
+.main .genre .stat .bar .num {
     height: 8px;
+    background-color: #9bcbf2;
+    border-radius: 14px;
+}
+
+.main .genre .stat:nth-of-type(1) .bar .num {
     width: 42%;
-    background-color: #9bcbf2;
-    border-radius: 14px;
 }
 
-.main .genre .stat:nth-child(2) .bar .num {
-    height: 8px;
+.main .genre .stat:nth-of-type(2) .bar .num {
     width: 25%;
-    background-color: #9bcbf2;
-    border-radius: 14px;
 }
 
-.main .genre .stat:nth-child(3) .bar .num {
-    height: 8px;
+.main .genre .stat:nth-of-type(3) .bar .num {
     width: 18%;
-    background-color: #9bcbf2;
-    border-radius: 14px;
 }
 
-.main .genre .stat:nth-child(4) .bar .num {
-    height: 8px;
+.main .genre .stat:nth-of-type(4) .bar .num {
     width: 15%;
-    background-color: #9bcbf2;
-    border-radius: 14px;
 }
 
 .main .activity {
@@ -211,28 +214,44 @@ body {
     height: auto;
     padding: 20px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-between;
     margin-bottom: 20px;
 }
 
-.main .activity .number {
-    height: 400px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    padding: 15px;
-    gap: 40px;
+.main .activity .title {
+    color: var(--text);
+    font-family: var(--secondary-font);
+    font-weight: 700;
+    font-size: 40px;
+    padding: 20px;
 }
 
-.main .activity .number p{
+.main .activity .container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.main .activity .container .number {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.main .activity .container .number p {
+    font-weight: 300;
     color: var(--text);
     font-family: var(--other-font);
 }
 
-.main .activity .box {
+.main .activity .container .box {
     padding: 30px;
+    padding-bottom: 0;
     flex: 1;
     display: flex;
     flex-direction: row;
@@ -241,41 +260,68 @@ body {
     align-self: last baseline;
 }
 
-.main .activity .box .stat {
-    flex: 1;
+.main .activity .container .box .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
 }
 
-.main .activity .box .stat .bar{
-    width: 10vw;
+.main .activity .container .box .stat .bar {
+    width: 5vw;
     background: rgba(155, 203, 242, 0.7);
     font-family: var(--other-font);
 }
 
-.main .activity .box .stat:nth-child(1) .bar{
-    height: calc(0.2*310px);
+.main .activity .box .stat:nth-child(1) .bar {
+    height: calc(0.2 * 310px);
 }
 
-.main .activity .box .stat:nth-child(2) .bar{
-    height: calc(0.5*310px);
+.main .activity .box .stat:nth-child(2) .bar {
+    height: calc(0.5 * 310px);
 }
 
-.main .activity .box .stat:nth-child(3) .bar{
-    height: calc(0.7*310px);
+.main .activity .box .stat:nth-child(3) .bar {
+    height: calc(0.7 * 310px);
 }
 
-.main .activity .box .stat:nth-child(4) .bar{
-    height: calc(0.4*310px);
+.main .activity .box .stat:nth-child(4) .bar {
+    height: calc(0.4 * 310px);
 }
 
-.main .activity .box .stat:nth-child(5) .bar{
-    height: calc(1*310px);
+.main .activity .box .stat:nth-child(5) .bar {
+    height: calc(1 * 310px);
 }
 
-.main .activity .box .stat:nth-child(6) .bar{
-    height: calc(0.1*310px);
+.main .activity .box .stat:nth-child(6) .bar {
+    height: calc(0.1 * 310px);
 }
 
-.main .activity .box .stat .month{
+.main .activity .box .stat:nth-child(7) .bar {
+    height: calc(0.7 * 310px);
+}
+
+.main .activity .box .stat:nth-child(8) .bar {
+    height: calc(0.9 * 310px);
+}
+
+.main .activity .box .stat:nth-child(9) .bar {
+    height: calc(0.2 * 310px);
+}
+
+.main .activity .box .stat:nth-child(10) .bar {
+    height: calc(0.6 * 310px);
+}
+
+.main .activity .box .stat:nth-child(11) .bar {
+    height: calc(1 * 310px);
+}
+
+.main .activity .box .stat:nth-child(12) .bar {
+    height: calc(0.2 * 310px);
+}
+
+.main .activity .box .stat .month {
     padding-top: 20px;
     color: var(--text-muted);
     font-family: var(--other-font);
@@ -290,14 +336,14 @@ body {
     margin-bottom: 20px;
 }
 
-.main .favourite .heading{
+.main .favourite .heading {
     font-family: var(--secondary-font);
     font-weight: 700;
     font-size: 40px;
     padding: 20px;
 }
 
-.main .favourite img{
+.main .favourite img {
     width: 200px;
     padding: 20px;
     aspect-ratio: 2/3;
@@ -306,10 +352,28 @@ body {
     border-radius: 30px;
 }
 
-.main .favourite p{
-    padding: 30px;
-    font-family: var(--other-font);
-    color: var(--text-muted);
+.main .favourite .rating {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+}
+
+.main .favourite .rating .name {
+    color: var(--text);
+    font-family: var(--secondary-font);
+    font-size: 30px;
+}
+
+.main .favourite .rating .star {
+    color: var(--text);
+    font-size: 30px;
+}
+
+.main .favourite .rating .num {
+    color: var(--text);
+    font-family: var(--secondary-font);
+    font-size: 30px;
 }
 
 .footer {
@@ -364,10 +428,10 @@ body {
     }
 
     .main .heading {
-    text-align: center;
+        text-align: center;
     }
 
-    .main .overview{
+    .main .overview {
         width: 85vw;
     }
 
@@ -375,5 +439,3 @@ body {
         width: 85vw;
     }
 }
-
-
